@@ -1,0 +1,854 @@
+{
+  "dataset": "Synthetic teammate examples; not real citizen data",
+  "datasetRows": 520,
+  "trainRows": 416,
+  "testRows": 104,
+  "groupCount": 40,
+  "split": {
+    "method": "deterministic grouped stratification by category and language; explicit template families plus same-language token Jaccard >= 0.78",
+    "seed": 42,
+    "targetTestFraction": 0.2,
+    "actualTestFraction": 0.2,
+    "templateGroupOverlap": 0
+  },
+  "priorReportedBaseline": {
+    "dataset": "Synthetic 400-row starter corpus; 80 held-out rows",
+    "departmentAccuracy": 0.825,
+    "categoryOrSubcategoryAccuracy": 0.4375,
+    "comparability": "Previous subcategory metric used 20 legacy labels; new category metric uses the five database-aligned categories."
+  },
+  "newResults": {
+    "department": {
+      "rows": 104,
+      "accuracy": 0.7692,
+      "macroPrecision": 0.8221,
+      "macroRecall": 0.8204,
+      "macroF1": 0.7891,
+      "perClass": [
+        {
+          "label": "Electricity",
+          "precision": 1,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        {
+          "label": "Health Services",
+          "precision": 0.9375,
+          "recall": 0.4688,
+          "f1": 0.625
+        },
+        {
+          "label": "Municipal Services",
+          "precision": 0.8148,
+          "recall": 0.9167,
+          "f1": 0.8627
+        },
+        {
+          "label": "Public Works",
+          "precision": 0.5161,
+          "recall": 1,
+          "f1": 0.6809
+        },
+        {
+          "label": "Water and Sanitation",
+          "precision": 0.8421,
+          "recall": 0.8,
+          "f1": 0.8205
+        }
+      ],
+      "confusionMatrix": {
+        "Electricity": {
+          "Electricity": 11,
+          "Health Services": 0,
+          "Municipal Services": 0,
+          "Public Works": 1,
+          "Water and Sanitation": 0,
+          "ABSTAIN": 0
+        },
+        "Health Services": {
+          "Electricity": 0,
+          "Health Services": 15,
+          "Municipal Services": 5,
+          "Public Works": 10,
+          "Water and Sanitation": 2,
+          "ABSTAIN": 0
+        },
+        "Municipal Services": {
+          "Electricity": 0,
+          "Health Services": 1,
+          "Municipal Services": 22,
+          "Public Works": 0,
+          "Water and Sanitation": 1,
+          "ABSTAIN": 0
+        },
+        "Public Works": {
+          "Electricity": 0,
+          "Health Services": 0,
+          "Municipal Services": 0,
+          "Public Works": 16,
+          "Water and Sanitation": 0,
+          "ABSTAIN": 0
+        },
+        "Water and Sanitation": {
+          "Electricity": 0,
+          "Health Services": 0,
+          "Municipal Services": 0,
+          "Public Works": 4,
+          "Water and Sanitation": 16,
+          "ABSTAIN": 0
+        }
+      }
+    },
+    "category": {
+      "rows": 104,
+      "accuracy": 0.7692,
+      "macroPrecision": 0.8221,
+      "macroRecall": 0.8204,
+      "macroF1": 0.7891,
+      "perClass": [
+        {
+          "label": "Electricity Outage",
+          "precision": 1,
+          "recall": 0.9167,
+          "f1": 0.9565
+        },
+        {
+          "label": "Public Health",
+          "precision": 0.9375,
+          "recall": 0.4688,
+          "f1": 0.625
+        },
+        {
+          "label": "Roads and Streetlights",
+          "precision": 0.5161,
+          "recall": 1,
+          "f1": 0.6809
+        },
+        {
+          "label": "Waste Management",
+          "precision": 0.8148,
+          "recall": 0.9167,
+          "f1": 0.8627
+        },
+        {
+          "label": "Water Supply",
+          "precision": 0.8421,
+          "recall": 0.8,
+          "f1": 0.8205
+        }
+      ],
+      "confusionMatrix": {
+        "Electricity Outage": {
+          "Electricity Outage": 11,
+          "Public Health": 0,
+          "Roads and Streetlights": 1,
+          "Waste Management": 0,
+          "Water Supply": 0,
+          "ABSTAIN": 0
+        },
+        "Public Health": {
+          "Electricity Outage": 0,
+          "Public Health": 15,
+          "Roads and Streetlights": 10,
+          "Waste Management": 5,
+          "Water Supply": 2,
+          "ABSTAIN": 0
+        },
+        "Roads and Streetlights": {
+          "Electricity Outage": 0,
+          "Public Health": 0,
+          "Roads and Streetlights": 16,
+          "Waste Management": 0,
+          "Water Supply": 0,
+          "ABSTAIN": 0
+        },
+        "Waste Management": {
+          "Electricity Outage": 0,
+          "Public Health": 1,
+          "Roads and Streetlights": 0,
+          "Waste Management": 22,
+          "Water Supply": 1,
+          "ABSTAIN": 0
+        },
+        "Water Supply": {
+          "Electricity Outage": 0,
+          "Public Health": 0,
+          "Roads and Streetlights": 4,
+          "Waste Management": 0,
+          "Water Supply": 16,
+          "ABSTAIN": 0
+        }
+      }
+    },
+    "byLanguage": {
+      "English": {
+        "rows": 26,
+        "department": {
+          "rows": 26,
+          "accuracy": 0.8462,
+          "macroPrecision": 0.8857,
+          "macroRecall": 0.9,
+          "macroF1": 0.8634,
+          "perClass": [
+            {
+              "label": "Electricity",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Health Services",
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            {
+              "label": "Municipal Services",
+              "precision": 0.8571,
+              "recall": 1,
+              "f1": 0.9231
+            },
+            {
+              "label": "Public Works",
+              "precision": 0.5714,
+              "recall": 1,
+              "f1": 0.7273
+            },
+            {
+              "label": "Water and Sanitation",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity": {
+              "Electricity": 3,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Health Services": {
+              "Electricity": 0,
+              "Health Services": 4,
+              "Municipal Services": 1,
+              "Public Works": 3,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Municipal Services": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 6,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Public Works": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 4,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Water and Sanitation": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 5,
+              "ABSTAIN": 0
+            }
+          }
+        },
+        "category": {
+          "rows": 26,
+          "accuracy": 0.8462,
+          "macroPrecision": 0.8857,
+          "macroRecall": 0.9,
+          "macroF1": 0.8634,
+          "perClass": [
+            {
+              "label": "Electricity Outage",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Public Health",
+              "precision": 1,
+              "recall": 0.5,
+              "f1": 0.6667
+            },
+            {
+              "label": "Roads and Streetlights",
+              "precision": 0.5714,
+              "recall": 1,
+              "f1": 0.7273
+            },
+            {
+              "label": "Waste Management",
+              "precision": 0.8571,
+              "recall": 1,
+              "f1": 0.9231
+            },
+            {
+              "label": "Water Supply",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity Outage": {
+              "Electricity Outage": 3,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Public Health": {
+              "Electricity Outage": 0,
+              "Public Health": 4,
+              "Roads and Streetlights": 3,
+              "Waste Management": 1,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Roads and Streetlights": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 4,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Waste Management": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 6,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Water Supply": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 5,
+              "ABSTAIN": 0
+            }
+          }
+        }
+      },
+      "Roman Telugu": {
+        "rows": 26,
+        "department": {
+          "rows": 26,
+          "accuracy": 0.8846,
+          "macroPrecision": 0.8981,
+          "macroRecall": 0.9167,
+          "macroF1": 0.9044,
+          "perClass": [
+            {
+              "label": "Electricity",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Health Services",
+              "precision": 0.8571,
+              "recall": 0.75,
+              "f1": 0.8
+            },
+            {
+              "label": "Municipal Services",
+              "precision": 0.8333,
+              "recall": 0.8333,
+              "f1": 0.8333
+            },
+            {
+              "label": "Public Works",
+              "precision": 0.8,
+              "recall": 1,
+              "f1": 0.8889
+            },
+            {
+              "label": "Water and Sanitation",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity": {
+              "Electricity": 3,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Health Services": {
+              "Electricity": 0,
+              "Health Services": 6,
+              "Municipal Services": 1,
+              "Public Works": 1,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Municipal Services": {
+              "Electricity": 0,
+              "Health Services": 1,
+              "Municipal Services": 5,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Public Works": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 4,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Water and Sanitation": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 5,
+              "ABSTAIN": 0
+            }
+          }
+        },
+        "category": {
+          "rows": 26,
+          "accuracy": 0.8846,
+          "macroPrecision": 0.8981,
+          "macroRecall": 0.9167,
+          "macroF1": 0.9044,
+          "perClass": [
+            {
+              "label": "Electricity Outage",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Public Health",
+              "precision": 0.8571,
+              "recall": 0.75,
+              "f1": 0.8
+            },
+            {
+              "label": "Roads and Streetlights",
+              "precision": 0.8,
+              "recall": 1,
+              "f1": 0.8889
+            },
+            {
+              "label": "Waste Management",
+              "precision": 0.8333,
+              "recall": 0.8333,
+              "f1": 0.8333
+            },
+            {
+              "label": "Water Supply",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity Outage": {
+              "Electricity Outage": 3,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Public Health": {
+              "Electricity Outage": 0,
+              "Public Health": 6,
+              "Roads and Streetlights": 1,
+              "Waste Management": 1,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Roads and Streetlights": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 4,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Waste Management": {
+              "Electricity Outage": 0,
+              "Public Health": 1,
+              "Roads and Streetlights": 0,
+              "Waste Management": 5,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Water Supply": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 5,
+              "ABSTAIN": 0
+            }
+          }
+        }
+      },
+      "Telugu script": {
+        "rows": 26,
+        "department": {
+          "rows": 26,
+          "accuracy": 0.5769,
+          "macroPrecision": 0.6977,
+          "macroRecall": 0.6567,
+          "macroF1": 0.5867,
+          "perClass": [
+            {
+              "label": "Electricity",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Health Services",
+              "precision": 1,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            {
+              "label": "Municipal Services",
+              "precision": 0.625,
+              "recall": 0.8333,
+              "f1": 0.7143
+            },
+            {
+              "label": "Public Works",
+              "precision": 0.3636,
+              "recall": 1,
+              "f1": 0.5333
+            },
+            {
+              "label": "Water and Sanitation",
+              "precision": 0.5,
+              "recall": 0.2,
+              "f1": 0.2857
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity": {
+              "Electricity": 3,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Health Services": {
+              "Electricity": 0,
+              "Health Services": 2,
+              "Municipal Services": 3,
+              "Public Works": 3,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Municipal Services": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 5,
+              "Public Works": 0,
+              "Water and Sanitation": 1,
+              "ABSTAIN": 0
+            },
+            "Public Works": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 4,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Water and Sanitation": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 4,
+              "Water and Sanitation": 1,
+              "ABSTAIN": 0
+            }
+          }
+        },
+        "category": {
+          "rows": 26,
+          "accuracy": 0.5769,
+          "macroPrecision": 0.6977,
+          "macroRecall": 0.6567,
+          "macroF1": 0.5867,
+          "perClass": [
+            {
+              "label": "Electricity Outage",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Public Health",
+              "precision": 1,
+              "recall": 0.25,
+              "f1": 0.4
+            },
+            {
+              "label": "Roads and Streetlights",
+              "precision": 0.3636,
+              "recall": 1,
+              "f1": 0.5333
+            },
+            {
+              "label": "Waste Management",
+              "precision": 0.625,
+              "recall": 0.8333,
+              "f1": 0.7143
+            },
+            {
+              "label": "Water Supply",
+              "precision": 0.5,
+              "recall": 0.2,
+              "f1": 0.2857
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity Outage": {
+              "Electricity Outage": 3,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Public Health": {
+              "Electricity Outage": 0,
+              "Public Health": 2,
+              "Roads and Streetlights": 3,
+              "Waste Management": 3,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Roads and Streetlights": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 4,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Waste Management": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 5,
+              "Water Supply": 1,
+              "ABSTAIN": 0
+            },
+            "Water Supply": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 4,
+              "Waste Management": 0,
+              "Water Supply": 1,
+              "ABSTAIN": 0
+            }
+          }
+        }
+      },
+      "Telugu-English mixed": {
+        "rows": 26,
+        "department": {
+          "rows": 26,
+          "accuracy": 0.7692,
+          "macroPrecision": 0.8429,
+          "macroRecall": 0.8083,
+          "macroF1": 0.7691,
+          "perClass": [
+            {
+              "label": "Electricity",
+              "precision": 1,
+              "recall": 0.6667,
+              "f1": 0.8
+            },
+            {
+              "label": "Health Services",
+              "precision": 1,
+              "recall": 0.375,
+              "f1": 0.5455
+            },
+            {
+              "label": "Municipal Services",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Public Works",
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6667
+            },
+            {
+              "label": "Water and Sanitation",
+              "precision": 0.7143,
+              "recall": 1,
+              "f1": 0.8333
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity": {
+              "Electricity": 2,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 1,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Health Services": {
+              "Electricity": 0,
+              "Health Services": 3,
+              "Municipal Services": 0,
+              "Public Works": 3,
+              "Water and Sanitation": 2,
+              "ABSTAIN": 0
+            },
+            "Municipal Services": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 6,
+              "Public Works": 0,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Public Works": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 4,
+              "Water and Sanitation": 0,
+              "ABSTAIN": 0
+            },
+            "Water and Sanitation": {
+              "Electricity": 0,
+              "Health Services": 0,
+              "Municipal Services": 0,
+              "Public Works": 0,
+              "Water and Sanitation": 5,
+              "ABSTAIN": 0
+            }
+          }
+        },
+        "category": {
+          "rows": 26,
+          "accuracy": 0.7692,
+          "macroPrecision": 0.8429,
+          "macroRecall": 0.8083,
+          "macroF1": 0.7691,
+          "perClass": [
+            {
+              "label": "Electricity Outage",
+              "precision": 1,
+              "recall": 0.6667,
+              "f1": 0.8
+            },
+            {
+              "label": "Public Health",
+              "precision": 1,
+              "recall": 0.375,
+              "f1": 0.5455
+            },
+            {
+              "label": "Roads and Streetlights",
+              "precision": 0.5,
+              "recall": 1,
+              "f1": 0.6667
+            },
+            {
+              "label": "Waste Management",
+              "precision": 1,
+              "recall": 1,
+              "f1": 1
+            },
+            {
+              "label": "Water Supply",
+              "precision": 0.7143,
+              "recall": 1,
+              "f1": 0.8333
+            }
+          ],
+          "confusionMatrix": {
+            "Electricity Outage": {
+              "Electricity Outage": 2,
+              "Public Health": 0,
+              "Roads and Streetlights": 1,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Public Health": {
+              "Electricity Outage": 0,
+              "Public Health": 3,
+              "Roads and Streetlights": 3,
+              "Waste Management": 0,
+              "Water Supply": 2,
+              "ABSTAIN": 0
+            },
+            "Roads and Streetlights": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 4,
+              "Waste Management": 0,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Waste Management": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 6,
+              "Water Supply": 0,
+              "ABSTAIN": 0
+            },
+            "Water Supply": {
+              "Electricity Outage": 0,
+              "Public Health": 0,
+              "Roads and Streetlights": 0,
+              "Waste Management": 0,
+              "Water Supply": 5,
+              "ABSTAIN": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "evaluationChallenges": {
+    "file": "evaluation_challenges.csv",
+    "rows": 48,
+    "trainingRowsIncluded": 0,
+    "unsupportedLanguageCases": 3,
+    "ambiguousOrAbstentionCases": 45
+  },
+  "limitations": "All rows and evaluation cases are synthetic. These metrics do not estimate real-world performance. Confidence is uncalibrated."
+}

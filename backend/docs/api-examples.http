@@ -1,0 +1,28 @@
+@base = http://localhost:4000
+@token = replace-after-login
+
+### Register a citizen
+POST {{base}}/api/auth/register
+Content-Type: application/json
+
+{"email":"citizen@example.test","password":"a-long-demo-password","fullName":"Demo Citizen"}
+
+### Log in
+POST {{base}}/api/auth/login
+Content-Type: application/json
+
+{"email":"citizen@example.test","password":"a-long-demo-password"}
+
+### Submit a grievance
+POST {{base}}/api/grievances
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"title":"Streetlight not working","description":"The streetlight near the public park entrance has not worked for several nights, creating a safety concern for residents.","location":"Ward 4, near public park"}
+
+### List my grievances
+GET {{base}}/api/grievances?page=1&limit=20
+Authorization: Bearer {{token}}
+
+### Health
+GET {{base}}/health

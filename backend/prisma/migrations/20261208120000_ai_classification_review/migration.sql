@@ -1,0 +1,11 @@
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "analysisKey" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "categorySuggestionId" TEXT REFERENCES "GrievanceCategory"("id") ON DELETE SET NULL ON UPDATE CASCADE;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "rawCategorySuggestion" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "rawDepartmentSuggestion" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "rawPrediction" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "confidenceCalibrated" BOOLEAN NOT NULL DEFAULT false;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "reviewRequired" BOOLEAN NOT NULL DEFAULT true;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "reviewReasons" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "language" TEXT;
+ALTER TABLE "GrievanceAIAnalysis" ADD COLUMN "abstained" BOOLEAN NOT NULL DEFAULT false;
+CREATE UNIQUE INDEX "GrievanceAIAnalysis_analysisKey_key" ON "GrievanceAIAnalysis"("analysisKey");
